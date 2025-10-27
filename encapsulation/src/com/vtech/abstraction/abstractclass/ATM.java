@@ -1,0 +1,14 @@
+package com.vtech.abstraction.abstractclass;
+
+public abstract class ATM {
+	abstract void withdraw();
+	abstract void checkbalance();
+	abstract void deposit();
+	
+	
+	public void insertcard() {
+		System.out.println("Inserting card...");
+	}
+	
+
+}
